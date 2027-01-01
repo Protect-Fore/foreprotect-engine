@@ -1,0 +1,15 @@
+{
+  "name": "foreprotect-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Explainable static checks for files and links",
+  "homepage": "https://foreprotect.org",
+  "license": "SEE LICENSE IN README.md",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/engine.test.mjs",
+    "update-drivers": "node tools/update-drivers.mjs"
+  }
+}
